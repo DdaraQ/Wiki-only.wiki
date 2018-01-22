@@ -7,3 +7,5 @@
 [점프 투 자바](https://wikidocs.net/book/31)
 
 [Font Awesome](http://fontawesome.io/icons/)
+
+[꿈꾸는 개발자, DBA 커뮤니티 구루비](http://www.gurubee.net/)
