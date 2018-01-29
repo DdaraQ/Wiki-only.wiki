@@ -9,3 +9,5 @@
 [Font Awesome](http://fontawesome.io/icons/)
 
 [꿈꾸는 개발자, DBA 커뮤니티 구루비](http://www.gurubee.net/)
+
+[간단한 기술 면접 질문 정리](http://manducku.tistory.com/44)
