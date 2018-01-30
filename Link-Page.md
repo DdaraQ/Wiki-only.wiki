@@ -13,3 +13,5 @@
 [간단한 기술 면접 질문 정리](http://manducku.tistory.com/44)
 
 [inflearn](https://www.inflearn.com/)
+
+[jQuery 강의 블로그](http://findfun.tistory.com/category/jQuery?page=8)
